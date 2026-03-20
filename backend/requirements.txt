@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+supabase==2.10.0
+pydantic-settings
+pydantic[email]
+python-dotenv
+httpx
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
